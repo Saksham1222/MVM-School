@@ -1,0 +1,7 @@
+{
+  "name": "Malviya Vidya Mandir School",
+  "description": "Official website for Malviya Vidya Mandir (MVM) School, Ghaziabad. A modern academic portal offering education from Nursery to Class 8 with a focus on holistic development and Indian values.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
